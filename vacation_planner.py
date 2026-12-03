@@ -4,11 +4,11 @@ from datetime import time
 import streamlit as st
 
 # =====================================
-# 계획표 - Streamlit 웹 버전
+# 하루결 - Streamlit 웹 버전
 # =====================================
 
 st.set_page_config(
-    page_title="계획표",
+    page_title="하루결 | 데일리 플래너",
     layout="wide",
 )
 
@@ -79,28 +79,28 @@ def set_done(day, index, widget_key):
 # -------------------------------------
 st.markdown("""
 <style>
-.stApp { background: #f4f6fb; }
+.stApp { background: #f6f7fb; }
 .block-container { max-width: 700px; padding-top: 1.5rem; padding-bottom: 3rem; }
 .hero {
-    background: "#eee";
+    background: linear-gradient(135deg, #6d5ce8 0%, #8b78f5 100%);
     color: white; padding: 27px 30px; border-radius: 18px;
-    margin-bottom: 22px; box-shadow: 0 8px 24px rgba(124,58,237,.16);
+    margin-bottom: 22px; box-shadow: 0 8px 24px rgba(109,92,232,.18);
 }
-.hero h1 { color: white; font-size: 29px; margin: 0 0 5px 0; }
-.hero p { color: #000; margin: 0; letter-spacing: 2px; font-size: 12px; }
+.hero h1 { color: white; font-size: 29px; margin: 0 0 5px 0; font-weight: 750; }
+.hero p { color: rgba(255,255,255,.82); margin: 0; letter-spacing: 2px; font-size: 12px; }
 .section-card {
-    background: white; border: 1px solid red; border-radius: 16px;
+    background: white; border: 1px solid #e8eaf2; border-radius: 16px;
     padding: 18px 20px; margin: 10px 0;
 }
-.small-muted { color: blue; font-size: 13px; }
+.small-muted { color: #777b8d; font-size: 13px; }
 div.stButton > button {
     border-radius: 10px; font-weight: 650; min-height: 42px;
 }
-[data-testid="stMetricValue"] { color: red; }
+[data-testid="stMetricValue"] { color: #6d5ce8; }
 </style>
 <div class="hero">
-  <h1>계획표</h1>
-  <p>PLANNER</p>
+  <h1>하루결</h1>
+  <p>DAILY PLANNER · 나만의 루틴</p>
 </div>
 """, unsafe_allow_html=True)
 
@@ -227,8 +227,9 @@ if st.session_state.save_message:
     st.caption(f"{st.session_state.save_message}")
 
 with st.expander("데이터 저장 안내"):
-    st.write(       
-        "앱의 내용이 초기화될 수 있습니다. "
+    st.write(
+        "일정은 앱과 같은 폴더의 vacation_data.json 파일에 저장됩니다. "
+        "배포 환경에 따라 앱을 다시 시작하면 저장 내용이 초기화될 수 있습니다."
     )
     if st.button("기본 시간표로 초기화"):
         st.session_state.schedule_data = make_default_data()

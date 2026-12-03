@@ -131,7 +131,7 @@ total = len(items)
 completed = sum(1 for item in items if item.get("done", False))
 rate = int(completed / total * 100) if total else 0
 
-st.markdown(f"### 💜 {day} 시간표")
+st.markdown(f"### ☁️ {day} 시간표")
 with st.container(border=True):
     metric_cols = st.columns([2, 1, 1])
     metric_cols[0].metric("오늘의 계획 달성률", f"{rate}%")
@@ -213,7 +213,7 @@ if items:
         if delete_submitted:
             delete_index = options[selected_label]
             removed = st.session_state.schedule_data[day].pop(delete_index)
-            # 현재 요일의 완료 체크 위젯 상태를 초기화해 인덱스 충돌 방지
+            # 현재 요일��� 완료 체크 위젯 상태를 초기화해 인덱스 충돌 방지
             for idx in range(len(items) + 1):
                 st.session_state.pop(f"done_{day}_{idx}", None)
             save_data()

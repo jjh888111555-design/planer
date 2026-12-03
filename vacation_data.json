@@ -1,164 +1,260 @@
 {
     "월요일": [
         {
-            "time": "07:30",
+            "time": "08:30",
             "activity": "기상 및 세면",
             "done": false
         },
         {
-            "time": "08:00",
+            "time": "09:00",
             "activity": "아침 식사",
             "done": false
         },
-        
         {
-            "time": "12:00",
+            "time": "10:00",
+            "activity": "자격증·관심 분야 공부",
+            "done": false
+        },
+        {
+            "time": "12:30",
             "activity": "점심 식사",
             "done": false
         },
-        
         {
-            "time": "18:00",
-            "activity": "저녁 식사",
+            "time": "14:00",
+            "activity": "진로 탐색 및 지원 준비",
+            "done": false
+        },
+        {
+            "time": "17:00",
+            "activity": "산책 또는 가벼운 운동",
+            "done": false
+        },
+        {
+            "time": "19:00",
+            "activity": "저녁 식사 및 휴식",
             "done": false
         }
     ],
     "화요일": [
         {
-            "time": "07:30",
+            "time": "08:30",
             "activity": "기상 및 세면",
             "done": false
         },
         {
-            "time": "08:00",
+            "time": "09:00",
             "activity": "아침 식사",
             "done": false
         },
-        
         {
-            "time": "12:00",
+            "time": "10:00",
+            "activity": "독서 또는 온라인 강의",
+            "done": false
+        },
+        {
+            "time": "12:30",
             "activity": "점심 식사",
             "done": false
         },
-       
         {
-            "time": "18:00",
-            "activity": "저녁 식사",
+            "time": "14:00",
+            "activity": "이력서·자기소개서 정리",
+            "done": false
+        },
+        {
+            "time": "16:30",
+            "activity": "방 정리 및 집안일 돕기",
+            "done": false
+        },
+        {
+            "time": "19:00",
+            "activity": "저녁 식사 및 자유 시간",
             "done": false
         }
     ],
     "수요일": [
         {
-            "time": "07:30",
+            "time": "08:30",
             "activity": "기상 및 세면",
             "done": false
         },
         {
-            "time": "08:00",
+            "time": "09:00",
             "activity": "아침 식사",
             "done": false
         },
-       
         {
-            "time": "12:00",
+            "time": "10:00",
+            "activity": "자격증·관심 분야 공부",
+            "done": false
+        },
+        {
+            "time": "12:30",
             "activity": "점심 식사",
             "done": false
         },
-       
         {
-            "time": "18:00",
-            "activity": "저녁 식사",
+            "time": "14:00",
+            "activity": "진학·취업 정보 알아보기",
+            "done": false
+        },
+        {
+            "time": "17:00",
+            "activity": "헬스 또는 동네 산책",
+            "done": false
+        },
+        {
+            "time": "19:00",
+            "activity": "저녁 식사 및 휴식",
             "done": false
         }
     ],
     "목요일": [
         {
-            "time": "07:30",
+            "time": "08:30",
             "activity": "기상 및 세면",
             "done": false
         },
-       
         {
-            "time": "12:00",
+            "time": "09:00",
+            "activity": "아침 식사",
+            "done": false
+        },
+        {
+            "time": "10:00",
+            "activity": "독서 또는 외국어 공부",
+            "done": false
+        },
+        {
+            "time": "12:30",
             "activity": "점심 식사",
             "done": false
         },
-       
         {
-            "time": "18:00",
-            "activity": "저녁 식사",
+            "time": "14:00",
+            "activity": "관심 분야 포트폴리오·자료 정리",
+            "done": false
+        },
+        {
+            "time": "17:00",
+            "activity": "가벼운 운동 및 샤워",
+            "done": false
+        },
+        {
+            "time": "19:00",
+            "activity": "저녁 식사 및 가족과 시간 보내기",
             "done": false
         }
     ],
     "금요일": [
         {
-            "time": "07:30",
+            "time": "08:30",
             "activity": "기상 및 세면",
             "done": false
         },
         {
-            "time": "08:00",
+            "time": "09:00",
             "activity": "아침 식사",
             "done": false
         },
-        
         {
-            "time": "12:00",
+            "time": "10:00",
+            "activity": "이번 주 공부·진로 계획 점검",
+            "done": false
+        },
+        {
+            "time": "12:30",
             "activity": "점심 식사",
             "done": false
         },
-       
         {
-            "time": "18:00",
-            "activity": "저녁 식사",
+            "time": "14:00",
+            "activity": "필요한 서류 및 일정 확인",
+            "done": false
+        },
+        {
+            "time": "16:30",
+            "activity": "카페나 도서관에서 여유 시간",
+            "done": false
+        },
+        {
+            "time": "19:00",
+            "activity": "저녁 식사 및 취미 생활",
             "done": false
         }
     ],
     "토요일": [
         {
-            "time": "07:30",
-            "activity": "기상 및 세면",
+            "time": "09:00",
+            "activity": "기상 및 느긋한 아침 준비",
             "done": false
         },
         {
-            "time": "08:00",
+            "time": "09:30",
             "activity": "아침 식사",
             "done": false
         },
-        
         {
-            "time": "12:00",
+            "time": "11:00",
+            "activity": "운동 또는 야외 활동",
+            "done": false
+        },
+        {
+            "time": "13:00",
             "activity": "점심 식사",
             "done": false
         },
-       
         {
-            "time": "18:00",
+            "time": "14:30",
+            "activity": "친구 만나기 또는 취미 생활",
+            "done": false
+        },
+        {
+            "time": "18:30",
             "activity": "저녁 식사",
+            "done": false
+        },
+        {
+            "time": "20:00",
+            "activity": "영화·게임 등 자유 시간",
             "done": false
         }
     ],
     "일요일": [
         {
-            "time": "07:30",
+            "time": "09:00",
             "activity": "기상 및 세면",
             "done": false
         },
         {
-            "time": "08:00",
+            "time": "09:30",
             "activity": "아침 식사",
             "done": false
         },
-       
         {
-            "time": "12:00",
+            "time": "11:00",
+            "activity": "가벼운 산책 및 휴식",
+            "done": false
+        },
+        {
+            "time": "13:00",
             "activity": "점심 식사",
             "done": false
         },
-       
         {
-            "time": "18:00",
-            "activity": "저녁 식사",
+            "time": "15:00",
+            "activity": "다음 주 일정과 목표 정리",
+            "done": false
+        },
+        {
+            "time": "17:00",
+            "activity": "가방·방 정리 및 가족과 시간 보내기",
+            "done": false
+        },
+        {
+            "time": "19:00",
+            "activity": "저녁 식사 후 일찍 쉬기",
             "done": false
         }
     ]
